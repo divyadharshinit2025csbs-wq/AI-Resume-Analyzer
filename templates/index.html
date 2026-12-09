@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Resume Analyzer</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #101827;
+            color: white;
+            text-align: center;
+            padding: 50px;
+        }
+
+        .container {
+            background: #1e293b;
+            width: 450px;
+            margin: auto;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            color: #a78bfa;
+        }
+
+        p {
+            color: #cbd5e1;
+        }
+
+        input {
+            padding: 12px;
+            margin: 12px;
+            width: 85%;
+            border-radius: 7px;
+            border: none;
+        }
+
+        button {
+            background: #8b5cf6;
+            color: white;
+            padding: 14px 25px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #7c3aed;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>AI Resume Analyzer</h1>
+
+        <p>Analyze your resume and discover your career potential.</p>
+
+        <h2>Upload Your Resume</h2>
+
+        <form action="/upload" method="POST"
+              enctype="multipart/form-data">
+
+            <h3>Target Job Role</h3>
+
+            <input type="text" name="job_role"
+                   placeholder="Example: Software Engineer" required>
+
+            <h3>Choose Your Resume</h3>
+
+            <input type="file" name="resume"
+                   accept=".pdf" required>
+
+            <br><br>
+
+            <button type="submit">Analyze Resume</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
